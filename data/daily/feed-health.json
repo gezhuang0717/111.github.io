@@ -1,27 +1,29 @@
 {
-  "checked_at": "2026-12-02T07:13:18+00:00",
+  "checked_at": "2026-12-02T23:23:26+00:00",
   "feeds": [
     {
       "source": "arXiv — ion traps & mass spectrometry",
-      "status": "FAILED",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "PASS",
+      "matched": 0,
+      "new": 0
     },
     {
       "source": "arXiv — nuclear masses, Q-values & astrophysics",
-      "status": "FAILED",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "PASS",
+      "matched": 2,
+      "new": 1
     },
     {
       "source": "INSPIRE-HEP Jobs — nuclear physics",
       "status": "PASS",
-      "matched": 6,
-      "new": 0
+      "matched": 8,
+      "new": 2
     },
     {
       "source": "APS Physics — news",
       "status": "PASS",
-      "matched": 23,
-      "new": 0
+      "matched": 24,
+      "new": 2
     },
     {
       "source": "Phys.org — nuclear physics",
@@ -45,13 +47,13 @@
       "source": "Physical Review C",
       "status": "PASS",
       "matched": 9,
-      "new": 2
+      "new": 0
     },
     {
       "source": "Nature Physics",
       "status": "PASS",
       "matched": 7,
-      "new": 0
+      "new": 2
     },
     {
       "source": "TRIUMF news",
@@ -61,9 +63,8 @@
     },
     {
       "source": "GANIL news",
-      "status": "PASS",
-      "matched": 10,
-      "new": 0
+      "status": "FAILED",
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "ECT* news & workshops",
@@ -73,8 +74,8 @@
     {
       "source": "IAEA — nuclear science news",
       "status": "PASS",
-      "matched": 0,
-      "new": 0
+      "matched": 1,
+      "new": 1
     },
     {
       "source": "Ion Traps Newsletter (iontraps.net)",
