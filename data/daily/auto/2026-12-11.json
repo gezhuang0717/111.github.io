@@ -1,0 +1,147 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-11",
+      "type": "news",
+      "title": "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles",
+      "summary": "Chirality is a property found throughout nature. Our hands are the best-known example: They are mirror images of each other but cannot be perfectly superimposed. In chemistry and biology, chirality is especially important because two mirror-image versions of the same molecule…",
+      "url": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "news",
+      "title": "X-rays reveal how a protein senses light by slowly unfolding",
+      "summary": "In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a cryptochrome, a type of light-sensitive protein, responds to illumination by unfolding. The results, published…",
+      "url": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "news",
+      "title": "The surface qubit: New quantum sensor gets closer to its targets",
+      "summary": "Quantum sensors can detect tiny magnetic fields, individual molecules and the spins of atoms and electrons. To work best, though, they need to get close to what they're measuring, and most of today's sensors are stuck inside the crystals that make them work.",
+      "url": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "news",
+      "title": "Event cameras capture fast biological processes with less data",
+      "summary": "Understanding how blood moves through vessels is essential for studying vascular health, disease progression and tissue function. Yet conventional optical imaging methods typically rely on high-speed cameras or rapid scanning approaches that continuously capture complete image…",
+      "url": "https://phys.org/news/2026-12-event-cameras-capture-fast-biological.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "news",
+      "title": "A new protocol 'purifies' qubits to preserve their fragile states",
+      "summary": "Quantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a…",
+      "url": "https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "paper",
+      "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
+      "summary": "Author(s): H. Lenske, F. Cappuzzello, and A. Spatafora (NUMEN Collaboration) Lepton number violating (LNV) $A({e}^{−},{e}^{+})X$ double charge exchange (LDCE) reactions on nuclei at accelerator facilities with multi-GeV beams are proposed as a probe for physics beyond the…",
+      "url": "http://link.aps.org/doi/10.1103/fyv5-zmx4",
+      "source": "Physical Review Letters — Nuclear Physics",
+      "tags": [
+        "nuclear",
+        "journal"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "paper",
+      "title": "Direct Measurement of the $^{59}\\mathrm{Cu}(p,\\text{ }α)^{56}\\mathrm{Ni}$ Excitation Function to Constrain the NiCu Cycle Strength and Its Impact on Explosive Nucleosynthesis",
+      "summary": "Author(s): E. Lopez-Saavedra, M. L. Avila, W.-J. Ong, P. Mohr, A. Psaltis, S. Ahn, H. Arora, L. Balliet, K. Bhatt, S. M. Cha, K. A. Chipps, J. Dopfer, I. A. Tolstukhin, R. Jain, M. J. Kim, K. Kolos, F. Montes, D. Neto, S. D. Pain, J. Pereira, J. S. Randhawa, L. J. Sun, C.…",
+      "url": "http://link.aps.org/doi/10.1103/3rxj-2hpp",
+      "source": "Physical Review Letters — Nuclear Physics",
+      "tags": [
+        "nuclear",
+        "journal"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "paper",
+      "title": "Detailed study of the $^{59}\\mathrm{Cu}(p,α)^{56}\\mathrm{Ni}$ reaction and constraints on its astrophysical reaction rate",
+      "summary": "Author(s): E. Lopez-Saavedra, M. L. Avila, W.-J. Ong, P. Mohr, S. Ahn, H. Arora, L. Balliet, K. Bhatt, S. M. Cha, K. A. Chipps, J. Dopfer, I. A. Tolstukhin, R. Jain, M. J. Kim, K. Kolos, F. Montes, D. Neto, S. D. Pain, J. Pereira, J. S. Randhawa, L. J. Sun, C. Ugalde, and L.…",
+      "url": "http://link.aps.org/doi/10.1103/j4tb-gb3x",
+      "source": "Physical Review C",
+      "tags": [
+        "nuclear",
+        "journal"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "paper",
+      "title": "Investigation of $α$-induced reactions on $^{92,94}\\mathrm{Mo}$ using the thick-target technique",
+      "summary": "Author(s): T. N. Szegedi, G. G. Kiss, P. Mohr, T. Szücs, and Gy. Gyürky Background : Nucleosynthesis simulations are needed to describe the element genesis in different astrophysical environments. Optical potentials are essential components in statistical model calculations for…",
+      "url": "http://link.aps.org/doi/10.1103/h466-d7pk",
+      "source": "Physical Review C",
+      "tags": [
+        "nuclear",
+        "journal"
+      ],
+      "lang": "en",
+      "published": "2026-12-10",
+      "collected_at": "2026-12-11",
+      "verification_status": "feed-collected",
+      "facility_ids": [
+        "riken-ribf"
+      ]
+    }
+  ],
+  "fetched": "2026-12-11T07:48:20+00:00"
+}
