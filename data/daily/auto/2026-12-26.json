@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-26",
+      "type": "news",
+      "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
+      "summary": "The liquid crystals that beam us the images on our smartphone and television screens may someday be used in an entirely new way to make computers more energy efficient. A team of physicists led by CU Boulder physics professor Ivan Smalyukh has discovered that the crystals, a…",
+      "url": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-22",
+      "collected_at": "2026-12-26",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "news",
+      "title": "Physicists predict 'magic angles' in new family of twisted materials",
+      "summary": "Loughborough University physicists have shown that a recently made class of ultrathin materials could share the remarkable \"magic angle\" properties of twisted graphene.",
+      "url": "https://phys.org/news/2026-12-physicists-magic-angles-family-materials.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-22",
+      "collected_at": "2026-12-26",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "news",
+      "title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
+      "summary": "Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanently altered using laser light. The study could pave the way for the development of powerful quantum technologies.",
+      "url": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-22",
+      "collected_at": "2026-12-26",
+      "verification_status": "feed-collected"
+    }
+  ],
+  "fetched": "2026-12-26T00:58:50+00:00"
+}
