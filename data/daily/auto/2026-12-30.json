@@ -91,7 +91,38 @@
       "published": "2026-12-29",
       "collected_at": "2026-12-30",
       "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "title": "The anatomy of a simple splash of liquid",
+      "summary": "When watched in slow motion, the response to an object falling into water is beautiful. In the video, a drop of water falls onto a smooth surface of water.",
+      "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+      "source": "Phys.org — nuclear physics",
+      "tags": [
+        "nuclear"
+      ],
+      "lang": "en",
+      "published": "2026-12-30",
+      "collected_at": "2026-12-30",
+      "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "paper",
+      "title": "Role of shell effects in fission across the Po-Pa region",
+      "summary": "Author(s): Dong-ying Huo, Kang Wu, Zheng Wei, Yu Zhang, Jun-run Wang, and Ze-en Yao The role of fragment shell effects in the transition from symmetric to asymmetric fission remains incompletely understood in the region from Po to Pa. In particular, symmetric charge…",
+      "url": "http://link.aps.org/doi/10.1103/hvv7-yshz",
+      "source": "Physical Review C",
+      "tags": [
+        "nuclear",
+        "journal"
+      ],
+      "lang": "en",
+      "published": "2026-12-30",
+      "collected_at": "2026-12-30",
+      "verification_status": "feed-collected"
     }
   ],
-  "fetched": "2026-12-30T01:47:26+00:00"
+  "fetched": "2026-12-30T14:00:50+00:00"
 }
