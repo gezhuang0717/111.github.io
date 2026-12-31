@@ -29,7 +29,26 @@
       "published": "2026-12-30",
       "collected_at": "2026-12-31",
       "verification_status": "feed-collected"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "paper",
+      "title": "High-precision mass measurements in the vicinity of $^{100}\\mathrm{Sn}$: Signatures of enhanced $N=50$ shell effects and constraints on x-ray burst nucleosynthesis",
+      "summary": "Author(s): D. S. Hou et al. We report high-precision mass measurements of proton-rich nuclei near the doubly magic nucleus $^{100}\\mathrm{Sn}$ using a multireflection time-of-flight mass spectrograph at the RIKEN RIBF facility. The masses of $^{91}\\mathrm{Rh},…",
+      "url": "http://link.aps.org/doi/10.1103/7pdn-qq9q",
+      "source": "Physical Review C",
+      "tags": [
+        "nuclear",
+        "journal"
+      ],
+      "lang": "en",
+      "published": "2026-12-30",
+      "collected_at": "2026-12-31",
+      "verification_status": "feed-collected",
+      "facility_ids": [
+        "riken-ribf"
+      ]
     }
   ],
-  "fetched": "2026-12-31T02:07:53+00:00"
+  "fetched": "2026-12-31T14:17:21+00:00"
 }
